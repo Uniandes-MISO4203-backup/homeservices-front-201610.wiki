@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Edit workExperience |
 |Autor: | Diego Ruiz |
 |Actor:| Contractor |
-|Resumen:| El actor puede editr su experiencia en la aplicación |
+|Resumen:| El actor puede editar su experiencia en la aplicación |
 |Precondición: | El usuario debe estar autenticado en la aplicación, y tener al menos una experiencia |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. EL usuario selecciona la opción de _Profile_ del actor del menú principal de la aplicación. |
