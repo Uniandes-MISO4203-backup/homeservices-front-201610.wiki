@@ -1,6 +1,6 @@
 ## **Diagrama de casos de uso**
 
-![](http://i68.tinypic.com/xgczyc.png)
+![](http://i66.tinypic.com/ixta20.png)
 
 ## Casos de uso **HomeService**
 
@@ -14,9 +14,8 @@
 * [R006 Edit service request](R006 Edit service request)
 * [R007 Delete service request](R007 Delete service request)
 * [R008 Create skill](R008 Create skill)
-* [R009 Edit skill](R009 Edit skill)
-* [R010 Delete skill](R010 Delete skill)
-* [R011 Create workExperience](R011 Create workExperience)
-* [R012 Edit workExperience](R012 Edit workExperience)
-* [R013 Delete workExperience](R013 Delete workExperience)
+* [R009 Delete skill](R009 Delete skill)
+* [R010 Create workExperience](R010 Create workExperience)
+* [R011 Edit workExperience](R011 Edit workExperience)
+* [R012 Delete workExperience](R012 Delete workExperience)
 
