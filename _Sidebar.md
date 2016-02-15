@@ -1,7 +1,7 @@
 # Contenido
 
 ## Inicial
-   * [Necesidades iniciales](Necesidades Iniciales)
+   * [Descripción global del proyecto](https://goo.gl/cHSCj1)
    * [Modelo conceptual inicial](Diagrama de clases)
    * [Casos de Uso](Casos de Uso)
 
