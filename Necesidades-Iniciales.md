@@ -1,1 +1,0 @@
-[Descripción global del proyecto](https://goo.gl/cHSCj1)
