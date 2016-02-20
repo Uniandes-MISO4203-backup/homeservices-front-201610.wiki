@@ -5,6 +5,7 @@
    * [Casos de Uso](Casos de Uso)
    * [Reglas de funcionamiento](Reglas de funcionamiento)
    * [Riesgos](Riesgos)
+   * [Planeación semanal](https://docs.google.com/spreadsheets/d/1m44GBHQegHLoJAaY1g02U9qtM2EWpY6nCaZG65mDhE4/edit?usp=sharing)
 
 ## Ciclo 1
 
