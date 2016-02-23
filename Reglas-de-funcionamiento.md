@@ -8,6 +8,5 @@
 # Calidad 
 * Lider revisa en Sonar periódicamente y el estado en Travis
 * Parámetros mínimos
-- Deuda máxima
--
--
+# Calidad 
+* habrá un criterio de aceptación por deuda técnica no justificada que sobrepase un valor (próximo a definir).
