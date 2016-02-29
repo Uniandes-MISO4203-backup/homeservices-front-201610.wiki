@@ -1,6 +1,6 @@
 
 ## Inicial
-   * [Descripción global del proyecto](https://goo.gl/87T8jr)
+   * [Descripción global del proyecto](https://goo.gl/2jZGfk)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Casos de Uso](Casos de Uso)
    * [Miembros del Equipo] (miembros)
