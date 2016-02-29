@@ -1,23 +1,13 @@
 **Miembros del Equipo**
-* **Nombre:** Jair Garcia Gonzales
-* **Correo:** j.garcia100@uniandes.edu.co
-* **Rol:** Líder de Equipo
 
-* **Nombre:** Luis Sebastian Talero Chacon
-* **Correo:** ls.talero21@uniandes.edu.co
-* **Rol:** Desarrollo Front
+| Nombre |  Correo |  Rol |
+|----|-----|-----| 
+|Jair Garcia Gonzales | j.garcia100@uniandes.edu.co | Líder de Equipo|
+|Luis Sebastian Talero Chacon | ls.talero21@uniandes.edu.co | Desarrollo Front|
+|Jhon Mario Lotero Salazar | jm.lotero10@uniandes.edu.co | Desarrollo Front|
+|Juan Camilo Cerquera Lozada | jc.cerquera10@uniandes.edu.co | Desarrollo Back|
+|Ludwing Badillo Dominguez | l.badillo10@uniandes.edu.co | Desarrollo Back|
 
-* **Nombre:** Jhon Mario Lotero Salazar
-* **Correo:** jm.lotero10@uniandes.edu.co
-* **Rol:** Desarrollo Front
-
-* **Nombre:** Juan Camilo Cerquera Lozada
-* **Correo:** jc.cerquera10@uniandes.edu.co
-* **Rol:** Desarrollo Back
-
-* **Nombre:** Ludwing Badillo Dominguez
-* **Correo:** l.badillo10@uniandes.edu.co
-* **Rol:** Desarrollo Back
 
 
 
