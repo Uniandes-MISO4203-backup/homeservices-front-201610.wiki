@@ -10,7 +10,7 @@
    * [Riesgos](Riesgos)
    * [Planeación semanal](https://docs.google.com/spreadsheets/d/1m44GBHQegHLoJAaY1g02U9qtM2EWpY6nCaZG65mDhE4/edit?usp=sharing)
    * [SonarQube](SonarQube)
-   * [Conclusiones ciclo 1](Conclusiones ciclo 1)
+   * [Conclusiones Ciclo 1](Conclusiones ciclo 1)
 
 
 ## Ciclo 2
