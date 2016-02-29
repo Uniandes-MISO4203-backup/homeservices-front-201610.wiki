@@ -14,9 +14,11 @@
 
 * Con los cambios hechos por el equipo, no tuvimos en cuneta las pruebas unitarias, y esto hizo que la cobertura de pruebas bajara. 
 
-* Existen bloques de código duplicados, que se muestran como "issues mayor", los cuales no son de gran importancia pero están afectando la calificación del proyecto.
+* Existen bloques de código duplicados, que se muestran como "mayors issues", los cuales no son de gran importancia pero están afectando la calificación del proyecto.
 
-> El impacto para la planeación del ciclo dos nos es muy grande, pero se deben agregar tareas para mejorar las pruebas unitarias en el módulo involucrado. En cuanto a la complejidad del módulo es una deuda que la podrìamos manejar mas adelante.
+* Existen "menor issues" que se deben a la forma en que se hacen los returns de los métodos.
+
+> El impacto para la planeación del ciclo es considerable y se deben  agregar tareas para mejorar las pruebas unitarias y en especial el manejo de la loss y auditoria. 
  
 
 
