@@ -22,5 +22,5 @@ Consultar periódicamente con la profesora quien representa al cliente.
 # Deuda Técnica Heredada
 1. El código inicial, contiene deuda técnica que no estaba contemplada.
 2. Impacto: 9
-3: Probabilidad: 9
+3. Probabilidad: 10
 4. Mitigación. Se debe generar tareas para cubrir la deuda técnica y asegurar que estos issues no se repetirán en el futuro, por medio del seguimiento en SonarQube por cada miembro del equipo.
