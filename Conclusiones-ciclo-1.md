@@ -3,12 +3,12 @@
 * Documentación
 * Pruebas fallando en front.
 
-# En algunos casos hizo falta más documentación en la wiki como en la creación de usuarios
+1.  En algunos casos hizo falta más documentación en la wiki como en la creación de usuarios
 
-# Se subestimó la parte de instalación y puesta a punto.
+1.  Se subestimó la parte de instalación y puesta a punto.
 
-# Se enfrentaron correctamente los desconocimientos tecnológicos.
+1.  Se enfrentaron correctamente los desconocimientos tecnológicos.
 
-# Ocurrieron errores imprevistos como en las máquinas virtuales.
+1.  Ocurrieron errores imprevistos como en las máquinas virtuales.
 
-# El equipo trabajo unido para cumplir el objetivo.
+1.  El equipo trabajo unido para cumplir el objetivo.
