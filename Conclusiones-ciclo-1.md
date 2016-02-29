@@ -3,6 +3,8 @@
 * Documentación
 * Pruebas fallando en front.
 
+# Como equipo
+
 1.  En algunos casos hizo falta más documentación en la wiki como en la creación de usuarios
 
 1.  Se subestimó la parte de instalación y puesta a punto.
