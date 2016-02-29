@@ -11,7 +11,6 @@
    * [Planeación semanal](https://docs.google.com/spreadsheets/d/1m44GBHQegHLoJAaY1g02U9qtM2EWpY6nCaZG65mDhE4/edit?usp=sharing)
 
 
-
 ## Ciclo 2
-
+* [Conclusiones-ciclo-1]
 ## Ciclo 3
