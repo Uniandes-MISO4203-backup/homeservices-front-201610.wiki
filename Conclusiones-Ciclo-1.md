@@ -3,6 +3,7 @@
 * Documentación
 * Pruebas fallando en front.
 * Se deben agregar algunas tareas adicionales a los requerimientos del Ciclo 2 para abordar y solucionar la deuda técnica. (Ver [SonarQube](SonarQube)) 
+* Falta documentaci`pon en el código.
 
 # Como equipo
 
