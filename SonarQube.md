@@ -21,6 +21,4 @@
 > El impacto para la planeación del Ciclo 2 es considerable y se deben  agregar tareas para mejorar las pruebas unitarias y en especial el manejo de la loss y auditoria. 
  
 
-![](https://github.com/MISO4203-201610/HomeServices-Front/blob/master/documents/arquitecturabase.JPG)
-
   
