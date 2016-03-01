@@ -12,6 +12,7 @@
    * [Planeación semanal](https://docs.google.com/spreadsheets/d/1m44GBHQegHLoJAaY1g02U9qtM2EWpY6nCaZG65mDhE4/edit?usp=sharing)
    * [SonarQube](SonarQube)
    * [Conclusiones Ciclo 1](Conclusiones ciclo 1)
+[Arquitectura](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Arquitectura)
 
 
 ## Ciclo 2
