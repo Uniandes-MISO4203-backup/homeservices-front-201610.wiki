@@ -1,4 +1,5 @@
 |Autor|Funcionalidad|Observaciones|Datos para Probar|
 |-----|-------------|-------------|-----------------|
-|Ludwing Badillo| Agregar Campo Descripción para un Service Request| Para todos los service Request, se agrego un campo descripción, por medio del cual los clientes que agregen un servicio, deben hacer una decripciòn de lo que se necesita realizar en el servicio dado.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: ServiceRequest|
-|Jhon Lotero| Agregar Campo Telefono para un contractor | Para todos los contractor, se agrego un campo telefono, por medio del cual se pueda contactar directamente al contratante.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: Contractor|
+|Ludwing Badillo| Agregar Campo Descripción para un Service Request| Para todos los service Request, se agrego un campo descripción, por medio del cual los clientes que agreguen un servicio, deben hacer una decripción de lo que se necesita realizar en el servicio dado.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: ServiceRequest|
+|Jhon Lotero| Agregar Campo Teléfono para un contractor | Para todos los contractor, se agrego un campo teléfono, por medio del cual se pueda contactar directamente al contratante.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: Contractor|
+|Luis Sebastián Talero| Se agrega campo ciudad para un contratista | Para un contratista se agregó el campo ciudad, con el fin de identificar la ubicación donde se solicitaran servicios|* Usuario: Prueba01 * Clave: Prueba01 * Opción: Contractor|
