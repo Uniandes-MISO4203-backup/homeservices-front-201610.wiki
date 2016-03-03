@@ -13,6 +13,7 @@
    * [SonarQube](SonarQube)
    * [Conclusiones Ciclo 1](Conclusiones ciclo 1)
    * [Arquitectura](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Arquitectura)
+   * Listado de Funcionalidades Realizadas(Funcionalidades Ciclo 1)
 
 
 ## Ciclo 2
