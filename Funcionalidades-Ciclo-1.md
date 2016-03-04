@@ -1,6 +1,6 @@
-|Autor|Funcionalidad|Observaciones|Datos para Probar|
+|Autor|Funcionalidad|Observaciones|Reglas para Probar|
 |-----|-------------|-------------|-----------------|
-|Ludwing Badillo| Agregar Campo Descripción para un Service Request| Para todos los service Request, se agrego un campo descripción, por medio del cual los clientes que agreguen un servicio, deben hacer una decripción de lo que se necesita realizar en el servicio dado.|* Usuario: Prueba01 (perfil customer) * Clave: Prueba01 * Opción: ServiceRequest|
+|Ludwing Badillo| Agregar Campo Descripción para un Service Request| Para todos los service Request, se agrego un campo descripción, por medio del cual los clientes que agreguen un servicio, deben hacer una descripción de lo que se necesita realizar en el servicio dado.|<li>Usuario (rol): Customer</li>  <li>Opción:</li> ServiceRequest|
 |Jair Garcia| Agregar campo de horas tipo a WorkExperience| Las experiencias laborales requieren tener registro de cuantas horas de trabajo representaron, haciendo mas preciso hacer comparativos de la experiencia de los contractors. Para esto se agrega el campo hours tipo Integer.|* Usuario: contractor Opción: Contractor->Edit->Work Experiences|
 |Jhon Lotero| Agregar Campo Teléfono para un contractor | Para todos los contractor, se agrego un campo teléfono, por medio del cual se pueda contactar directamente al contratante.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: Contractor|
 |Luis Sebastián Talero| Se agrega campo ciudad para un contratista | Para un contratista se agregó el campo ciudad, con el fin de identificar la ubicación donde se prestarán servicios.|* Usuario: Prueba01 * Clave: Prueba01 * Opción: Contractor|
