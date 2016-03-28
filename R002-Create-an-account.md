@@ -11,4 +11,4 @@
 |                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
 |                        | 4. La cuenta ha sido creada en la aplicación |
 |Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
-|Caminos de excepción: |En el paso 3 cuando la información no esta completa el sistema le informa al usuario para que intente nuevamente.|
+|Caminos de excepción: ||
