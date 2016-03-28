@@ -12,4 +12,4 @@
 |                        | 4. El usuario selecciona la opción _Delete_|
 ||5. La aplicación borra la experiencia |
 |Postcondición:| Se puede ver el perfil del usuario en la aplicación sin la experiencia|
-|Caminos de excepción: | El usuario selecciona otro menú en el paso 2 |
+|Caminos de excepción: | |
