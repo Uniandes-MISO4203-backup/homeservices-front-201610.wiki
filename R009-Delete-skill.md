@@ -12,4 +12,4 @@
 |                        | 4. El usuario selecciona la opción _Delete_ |
 |                        | 5. La aplicación ha borrado la habilidad para el usuario.|
 |Postcondición:| Se puede ver en el perfil del usuario las nueva habilidad creada|
-|Caminos de excepción: | El usuario no puede borrar ninguna habilidad en el paso 4 |
+|Caminos de excepción: | |
