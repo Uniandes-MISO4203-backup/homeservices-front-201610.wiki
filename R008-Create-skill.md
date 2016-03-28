@@ -12,4 +12,4 @@
 |                        | 4. El usuario guarda la habilidad seleccionando el botón _Add_ y luego _Ok_ |
 |                        | 5. La aplicación ha creado la habilidad para el usuario.|
 |Postcondición:| Se puede ver en el perfil del usuario las nueva habilidad creada|
-|Caminos de excepción: | El usuario no puede seleccionar ninguna habilidad en el paso 4 |
+|Caminos de excepción: ||
