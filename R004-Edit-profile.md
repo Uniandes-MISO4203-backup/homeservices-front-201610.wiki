@@ -11,4 +11,4 @@
 |                        | 3. El usuario puede editar los campos de su perfil en la aplicación. |
 ||4. El usuario guarda los cambios realizados en el formulario|
 |Postcondición:| Se puede ver el perfil del usuario en la aplicación actualizado|
-|Caminos de excepción: | El usuario selecciona otro menú en el paso 2 |
+|Caminos de excepción: |  |
