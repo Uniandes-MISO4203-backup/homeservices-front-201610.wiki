@@ -11,4 +11,4 @@
 |                        | 3. El usuario digita la información y guarda la solicitud. |
 |                        | 4. La solicitud ha sido creada en la aplicación |
 |Postcondición:| La aplicación ha creado una solicitud de servicio |
-|Caminos de excepción: |En el paso 3 cuando la información no esta completa la aplicación le informa al usuario para que intente nuevamente.|
+|Caminos de excepción: ||
