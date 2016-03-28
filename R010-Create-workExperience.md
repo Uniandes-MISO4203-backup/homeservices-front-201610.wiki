@@ -13,4 +13,4 @@
 ||5. El usuario digita la información y guarda la experiencia |
 ||6. La aplicación muestra la experiencia del usuario en el perfil|
 |Postcondición:| Se puede ver el perfil del usuario en la aplicación la nueva experiencia|
-|Caminos de excepción: | El usuario selecciona otro menú en el paso 2, el usuario no completa el paso 4 |
+|Caminos de excepción: | |
