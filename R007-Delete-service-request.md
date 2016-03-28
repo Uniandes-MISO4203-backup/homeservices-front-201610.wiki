@@ -10,4 +10,4 @@
 |                        | 2. EL usuario selecciona la opción _Delete_ para la solicitud a borrar.|
 |                        | 3. La solicitud ha sido borrada en la aplicación |
 |Postcondición:| La aplicación ha borrado una solicitud de servicio |
-|Caminos de excepción: |En el paso 2 cuando el usuario no tiene solicitudes no podrá realizar la acción.|
+|Caminos de excepción: ||
