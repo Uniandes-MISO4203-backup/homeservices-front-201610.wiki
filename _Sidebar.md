@@ -24,3 +24,4 @@
 * [Requerimientos Ciclo 3] (https://docs.google.com/spreadsheets/d/197r9Dc7Sj86N4ZpAs6-9bVMwJHRAnh_StY6TQjcbOx8/edit#gid=1633115221)
 * [Riesgos Ciclo 3] (Riesgos Ciclo 3)
 * [Estrategia Ciclo 3] (Estrategia Ciclo 3)
+* [Criterio Selección Requerimientos] (Seleccion Req Ciclo 3)
