@@ -21,4 +21,4 @@
 
 ## Ciclo 3
 * [Objetivos Ciclo 3](Objetivos ciclo 3) 
-* [Requerimentos Ciclo 3] (https://drive.google.com/drive/folders/0B254FK9HsKMxTVFEVUVzN2xhRkE)
+* [Requerimientos Ciclo 3] (https://docs.google.com/spreadsheets/d/197r9Dc7Sj86N4ZpAs6-9bVMwJHRAnh_StY6TQjcbOx8/edit#gid=1633115221)
