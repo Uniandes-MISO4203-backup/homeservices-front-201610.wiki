@@ -20,4 +20,4 @@
    * [Funcionalidades Ciclo 2](https://docs.google.com/spreadsheets/d/1qH2ReWk1D83SFjjD3PnF0to4Ep6y17-WuU32eOGYo7M/edit#gid=1328731776)
 
 ## Ciclo 3
-* [Objetivos](Objetivos) 
+* [Objetivos Ciclo 3](Objetivos ciclo 3) 
