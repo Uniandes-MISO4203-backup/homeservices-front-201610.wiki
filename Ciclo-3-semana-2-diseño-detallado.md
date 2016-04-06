@@ -13,4 +13,4 @@ La página debe contener:
 * Dependencia a otras pantallas en desarrollo.
 
 Diseños:
-* [R12](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Ciclo-3-semana-2-R12-dise%C3%B1o-detallado)
+* [R9](https://github.com/MISO4203-201610/HomeServices-Front/wiki/R9-Listado-de-cotizaciones-para-cliente)
