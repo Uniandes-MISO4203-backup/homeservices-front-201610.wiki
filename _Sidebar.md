@@ -25,4 +25,4 @@
 * [Riesgos Ciclo 3] (Riesgos Ciclo 3)
 * [Estrategia Ciclo 3] (Estrategia Ciclo 3)
 * [Criterio Selección Requerimientos] (Selección Requerimientos  Ciclo 3)
-* [Presentación Ciclo 3]
+* [Presentación Ciclo 3](https://docs.google.com/presentation/d/1NjbQDxLU_9EoGbT1kbJz0_mMXeAriW6KSkSKUIiM_3w/edit#slide=id.p)
