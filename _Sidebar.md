@@ -4,6 +4,7 @@
    * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Casos de Uso](Casos de Uso)
    * [Miembros del Equipo] (miembros)
+   * [Diccionario de datos] (Diccionario de datos)
 
 
 ## Ciclo 1
