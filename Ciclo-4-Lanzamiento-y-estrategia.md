@@ -19,3 +19,7 @@ Aprovechando la distribución de calificaciones que debe hacer el grupo al final
 * Entregar funcionalidad sin pruebas automáticas.
 
 La calificación se distribuirá proporcionalmente a los puntos con los que finalice cada miembro.
+
+## Deuda técnica
+Durante el avance del proyecto, se irán trabajando tareas de deuda técnica, especialmente en la primer semana.
+Esto con el fin de que los nuevos integrantes conozcan el código fuente y poder reducir la deuda antes de continuar con el trabajo.
