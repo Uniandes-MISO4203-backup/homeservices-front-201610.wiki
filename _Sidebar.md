@@ -32,3 +32,4 @@
 * [Requerimientos ] (https://drive.google.com/open?id=1UfkiN8XBEHNxc8iXOqBOjQFY2U1DgVLIP5BImyk8cL8)
 * [Objetivos ](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Objetivos-Ciclo-4)
 * [Riesgos] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Riesgos-ciclo-4)
+* [Estrategia] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Ciclo-4-Lanzamiento-y-estrategia)
