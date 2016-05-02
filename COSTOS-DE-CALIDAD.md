@@ -21,7 +21,7 @@ Con el fin de asegurar la calidad del proyecto, evitar errores en producción y 
 ***
 **A. Costos de Fallas Internas**
 
-•	Corrección de defectos encontrados en las pruebas: En el evento de que sucedan errores en la ejecución de las pruebas o los resultados de las mimas no sean conformes con los requerimientos, se procederá a asignar recursos y tiempo para su corrección.
+•	Corrección de defectos encontrados en las pruebas: En el evento de que sucedan errores en la ejecución de las pruebas o los resultados de las mismas no sean conformes con los requerimientos, se procederá a asignar recursos y tiempo para su corrección.
 *** 
 **B. Costos de Fallas Externas**
 
