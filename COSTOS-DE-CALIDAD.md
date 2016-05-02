@@ -1,5 +1,6 @@
 ## Costos de Conformidad – Buena Calidad
 Con el fin de asegurar la calidad del proyecto, evitar errores en producción y cumplir con las definiciones de los requerimientos para este último ciclo, se han programado las siguientes actividades: 
+***
 '''
 **A. Costos de Prevención**
 
@@ -9,6 +10,7 @@ Con el fin de asegurar la calidad del proyecto, evitar errores en producción y 
 
 •	Análisis y elaboración del diseño de la solución: En sesiones con la participación de todos los integrantes del grupo se realizaran los análisis necesarios para el diseño de una  solución acorde con las restricciones de tiempo, calidad y recursos.  
 '''
+***
 **B. Costos de Detección**
 
 •	Pruebas Unitarias: Cada miembro del grupo realizará las pruebas unitarias relacionadas con los requerimientos y funcionalidades implementadas. Es responsabilidad en este punto preparar los datos de prueba y el ambiente necesario para su ejecución.
