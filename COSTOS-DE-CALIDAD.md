@@ -18,11 +18,12 @@ Con el fin de asegurar la calidad del proyecto, evitar errores en producción y 
 •	Verificación de la funcionalidad integrando desarrollos de Front-End y Back-End. Se han asignado dentro del grupo responsables de validar las funcionalidades implementadas por otros miembros del grupo.
 ***
 ## Costos de No Conformidad.
-
+***
 **A. Costos de Fallas Internas**
 
 •	Corrección de defectos encontrados en las pruebas: En el evento de que sucedan errores en la ejecución de las pruebas o los resultados de las mimas no sean conformes con los requerimientos, se procederá a asignar recursos y tiempo para su corrección.
- 
+*** 
 **B. Costos de Fallas Externas**
 
 •	El objetivo del grupo es que no existan fallas externas.
+***
