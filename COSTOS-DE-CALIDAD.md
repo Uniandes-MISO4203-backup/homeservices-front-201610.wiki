@@ -1,4 +1,4 @@
-## Costos de Calidad
+## Costos de Conformidad
 1. La salida de dos integrantes del grupo y su reemplazo con dos personas nuevas que llegan a conocer el proyecto genera confusión y disminuye la experiencia del grupo. Lo anterior genera retrasos y errores en el desarrollo.
 2. Impacto: 9
 
