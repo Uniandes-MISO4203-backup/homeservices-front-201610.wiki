@@ -16,7 +16,7 @@ Con el fin de asegurar la calidad del proyecto, evitar errores en producción y 
 •	Pruebas Automáticas: Basado en los diferentes componentes implementados en las diferentes capas, cada miembro del grupo codificará las pruebas automáticas que garantizaran el cumplimiento de la funcionalidad.
 
 •	Verificación de la funcionalidad integrando desarrollos de Front-End y Back-End. Se han asignado dentro del grupo responsables de validar las funcionalidades implementadas por otros miembros del grupo.
-
+***
 ## Costos de No Conformidad.
 
 **A. Costos de Fallas Internas**
