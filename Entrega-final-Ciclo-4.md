@@ -1,9 +1,9 @@
 # Análisis de encuestas
-- Fernando Gutierrez
-- Jair García
-- Jhon Lotero
-- Jhony Toro
-- Luis Talero
+- [Fernando Gutierrez](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-fernando-gutierrez)
+- [Jair García](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jair-garcia)
+- [Jhon Lotero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jhon-loteri)
+- [Jhony Toro](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jhony-toro)
+- [Luis Talero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-luis-talero)
 
 # Métricas de producto
 - [Estadísticas y análisis de estimado PROBE](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Estad%C3%ADsticas-y-estimaci%C3%B3n-de-c%C3%B3digo)
