@@ -13,8 +13,8 @@
 
 # Métricas de proceso
 - [Cumplimiento de métricas de objetivos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Objetivos-Ciclo-4)
-- [Análisis de valor ganado](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado)
-- [Análisis de productividad de desarrollo](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado)
+- [Análisis de valor ganado](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado#an%C3%A1lisis-de-valor-ganado)
+- [Análisis de productividad de desarrollo](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado#productividad-del-equipo)
 
 # Reflexión estrella de mar 
 - [Integración de nuevos miembros](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reflexi%C3%B3n-estrella-de-mar-aspectos-relevantes#la-integraci%C3%B3n-de-los-nuevos-miembros)
