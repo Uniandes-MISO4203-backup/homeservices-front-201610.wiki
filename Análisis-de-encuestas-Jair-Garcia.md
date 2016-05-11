@@ -1,0 +1,4 @@
+- Los compañeros están de acuerdo en que se ha hecho un gran esfuerzo tanto en trabajo individual como grupal.
+- Se encuentran 2 posibles opciones de mejora en el campo de la comunicación y liderazgo. Mejorar las vías de solicitar y motivar el equipo. 
+- En relación con el ítem anterior se puede mejorar la actitud positiva en el trabajo y flexibilidad ante las ideas de los demás.
+- Puede mejorarse la entrega a tiempo de las funcionalidades (seguir el desarrollo siguiendo los contratos, sin esperar que el backend esté desarrollado)
