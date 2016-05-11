@@ -7,7 +7,7 @@
 
 # Métricas de producto
 - [Estadísticas y análisis de estimado PROBE](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Estad%C3%ADsticas-y-estimaci%C3%B3n-de-c%C3%B3digo)
-- [JHON Cumplimiento de requerimientos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/cumplimiento-de-requerimientos)
+- [Cumplimiento de requerimientos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Porcentaje-de-requerimientos-implementados)
 - [Desarrollo, cubrimiento de pruebas y deuda técnica](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reporte-de-Desarrollo,-cubrimiento-de-pruebas-y-deuda-t%C3%A9cnica)
 - [Reporte de costos de calidad](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reporte-de-costos-de-calidad)
 
