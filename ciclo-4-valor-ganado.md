@@ -13,3 +13,14 @@ Con el objetivo de hacer seguimiento, análisis y obtener conclusiones sobre el 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado_Ganado_Real.PNG)
 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado.PNG)
+
+# Productividad del equipo 
+
+La productividad del equipo en términos de LOC cambia dependiendo del lenguaje en que se trabaja.
+En los historiales facilitados para la estimación PROBE se tiene:
+
+- Productividad Frontend (JS+HTML): 10.75 LOC / Hora .
+- Productividad Backend (Java en Services y Logic): 27.70
+
+Para medir la misma productividad, partimos desde las métricas del producto para conocer cuantas líneas de código fueron desarrolladas, y las métricas de proceso para saber el tiempo real destinado a ejecutar cada una de los Requerimientos.
+
