@@ -1,5 +1,3 @@
-## Reporte de Desarrollo y cubrimiento de pruebas
-
 ### Pruebas automáticas Frontend
 Al finalizar el desarrollo se logró un cubrimiento del 83.8% de las líneas de código y un 63% de cubrimiento en condicionales (http://157.253.238.75:9000/dashboard/index/33821).
 Esta tarea se delegó en un único desarrollador (Jair) especializado en todo la parte de frontend.
