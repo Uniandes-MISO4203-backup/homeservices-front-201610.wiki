@@ -20,7 +20,15 @@ La productividad del equipo en términos de LOC cambia dependiendo del lenguaje 
 En los historiales facilitados para la estimación PROBE se tiene:
 
 - Productividad Frontend (JS+HTML): 10.75 LOC / Hora .
-- Productividad Backend (Java en Services y Logic): 27.70
+- Productividad Backend (Java en Services y Logic): 27.70 LOC / Hora.
 
 Para medir la misma productividad, partimos desde las métricas del producto para conocer cuantas líneas de código fueron desarrolladas, y las métricas de proceso para saber el tiempo real destinado a ejecutar cada una de los Requerimientos.
 
+|Requerimiento|Frontend (JS+HTML LOC)|Tiempo real Frontend|Productividad Frontend (LOC / Hora)|Backend (Java LOC)| Tiempo real Backend|Productividad Backend (LOC / Hora)|
+|---|---|---|---|---|---|---|
+|R11|157|-|-|520|-|-|
+|R12|248|-|-|1070|-|-|
+|R13|218|-|-|436|-|-|
+|R15|99|-|-|56|-|-|
+|R17|42|-|-|236|-|-|
+|**Total y productividad media**|**764**|-|-|**2318**|-|-|
