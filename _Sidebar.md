@@ -37,7 +37,4 @@
 * [Integración de nuevos compañeros] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Integraci%C3%B3n-de-nuevos-compa%C3%B1eros-al-grupo)
 * [Costos de calidad] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/COSTOS-DE-CALIDAD)
 
-## Entrega final
-* [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora)
-* [Métricas de producto] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/M%C3%A9tricas-de-producto)
-* [Presentación Final] (https://docs.google.com/presentation/d/15Hb08yEhkfv8KNaAQAU2eWl6T9xYVtHyx5Ur5w3waok/edit#slide=id.p3)
+## [Entrega final](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Entrega-final-Ciclo-4)
