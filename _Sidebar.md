@@ -41,3 +41,4 @@
 
 * [Costos de calidad] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/COSTOS-DE-CALIDAD)
 * [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas)
+* [Métricas de producto] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/M%C3%A9tricas-de-producto)
