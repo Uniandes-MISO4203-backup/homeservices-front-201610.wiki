@@ -1,9 +1,9 @@
 # Análisis de encuestas
-- [Fernando Gutierrez](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-fernando-gutierrez)
-- [Jair García](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jair-garcia)
-- [Jhon Lotero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jhon-loteri)
-- [Jhony Toro](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-jhony-toro)
-- [Luis Talero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/analisis-de-encuestas-luis-talero)
+- [Fernando Gutierrez](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-fernando-gutierrez)
+- [Jair García](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jair-Garcia)
+- [Jhon Lotero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jhon-Lotero)
+- [Jhony Toro](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jhony-Toro)
+- [Luis Talero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Luis-Talero)
 
 # Métricas de producto
 - [Estadísticas y análisis de estimado PROBE](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Estad%C3%ADsticas-y-estimaci%C3%B3n-de-c%C3%B3digo)
