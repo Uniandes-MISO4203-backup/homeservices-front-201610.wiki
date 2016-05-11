@@ -4,6 +4,6 @@ Con el objetivo de lograr seguimientos, análisis y conclusiones sobre el desarr
 
 |Observación| Descripción|
 |--------|------------|
-|Fase Inicial de Ciclo  (Primera Semana): |-vvvvvvvv---|
+|Fase Inicial de Ciclo  (Primera Semana): |Se observa que durante los primeros cuatro días de la primera semana  no se cumplió con las actividades planeadas, este atraso fue superado dentro de los tres días siguientes siendo necesario ampliar las horas de dedicación diaria.|
 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado_Ganado_Real.PNG)
