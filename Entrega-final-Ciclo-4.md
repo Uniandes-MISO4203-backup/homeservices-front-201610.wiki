@@ -1,5 +1,5 @@
 # Análisis de encuestas
-- [Fernando Gutierrez](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-fernando-gutierrez)
+- [Fernando Gutierrez](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Fernando-Gutierrez)
 - [Jair García](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jair-Garcia)
 - [Jhon Lotero](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jhon-Lotero)
 - [Jhony Toro](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Análisis-de-encuestas-Jhony-Toro)
