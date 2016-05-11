@@ -32,10 +32,3 @@ Menores
 Algunos hallazgos de se consideran Falso positivo:
 - Código duplicado: dado que la estructura de los Entity y los DTO, pese a ser similares, en realidad no hay forma de simplificar dicho código.
 - Constructores private para clases abstract (Converters), no se hacen porque generan bajas en cubrimiento
-
-### Pruebas de usuario
-En el anterior ciclo se evidenció que aunque los desarrolladores finalizaban sus asignaciones no se preocupaban por cómo estas interactuaban con otras, existiendo algunas veces funcionalidades que no tenían acceso si no se insertaban datos específicos en la base de datos (condiciones provenientes de otros módulos). Dado esto y para medir los costos de calidad y no conformidad se decidió que toda funcionalidad sería probada por otro(s) miembros del equipo que no la hubieran desarrollado. Para tal fin se destinó un 20% del tiempo estimado de desarrollo.
-El proceso redundó en:
-- Detección de errores en R11 (relacionados con frontend y logic)
-- Detección de error en R12 (relacionado con frontend)
-- Discución de algunos escenarios que debieron ser explicados al probador (inicialmente parecían errores, pero no lo fueron)
