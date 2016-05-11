@@ -5,3 +5,4 @@
 |Objetivo| Medición Obtenida |  Métrica de Resultado|
 |--------|-------------------|----------------------|
 |Bajar Deuda Técnica y Aumentar Cubrimiento de pruebas automáticas | 111111 | 11111111111111 | 
+|Lograr una adecuada incorporación de las nuevas personas que ingresan al equipo. | 222222 | 2222222222 | 
