@@ -36,7 +36,7 @@
 * [Estimación] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Estimación-ciclo-4)
 * [Integración de nuevos compañeros] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Integraci%C3%B3n-de-nuevos-compa%C3%B1eros-al-grupo)
 * [Costos de calidad] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/COSTOS-DE-CALIDAD)
-
+* [Presentación Ciclo 4] (https://docs.google.com/presentation/d/15Hb08yEhkfv8KNaAQAU2eWl6T9xYVtHyx5Ur5w3waok/edit#slide=id.p3)
 
 ## Entrega final
 * [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas)
