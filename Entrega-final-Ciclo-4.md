@@ -12,7 +12,7 @@
 - [Reporte de costos de calidad](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reporte-de-costos-de-calidad)
 
 # Métricas de proceso
-- [Cumplimiento de métricas de objetivos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Objetivos-Ciclo-4)
+- [Cumplimiento de métricas de objetivos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Cumplimiento-de-M%C3%A9tricas-de-Objetivo)
 - [Análisis de valor ganado](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado#an%C3%A1lisis-de-valor-ganado)
 - [Análisis de productividad de desarrollo](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado#productividad-del-equipo)
 
