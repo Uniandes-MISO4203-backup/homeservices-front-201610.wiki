@@ -2,6 +2,7 @@
 
 |Objetivo| Descripción| Estrategia| Medición|
 |--------|------------|-----------|---------|
+|aaaaaa|-vvvvvvvv---|-----------|---------|
 
 
 
