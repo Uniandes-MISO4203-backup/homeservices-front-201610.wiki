@@ -19,16 +19,20 @@ Con el objetivo de hacer seguimiento, análisis y obtener conclusiones sobre el 
 La productividad del equipo en términos de LOC cambia dependiendo del lenguaje en que se trabaja.
 En los historiales facilitados para la estimación PROBE se tiene:
 
-- Productividad Frontend (JS+HTML): 10.75 LOC / Hora .
+- Productividad Frontend (JS): 10.75 LOC / Hora . No estamos seguros de que incluya código HTML y CSS.
 - Productividad Backend (Java en Services y Logic): 27.70 LOC / Hora.
 
 Para medir la misma productividad, partimos desde las métricas del producto para conocer cuantas líneas de código fueron desarrolladas, y las métricas de proceso para saber el tiempo real destinado a ejecutar cada una de los Requerimientos.
 
-|Requerimiento|Frontend (JS+HTML LOC)|Tiempo real Frontend|Productividad Frontend (LOC / Hora)|Backend (Java LOC)| Tiempo real Backend|Productividad Backend (LOC / Hora)|
-|---|---|---|---|---|---|---|
-|R11|157|-|-|520|-|-|
-|R12|248|-|-|1070|-|-|
-|R13|218|-|-|436|-|-|
-|R15|99|-|-|56|-|-|
-|R17|42|-|-|236|-|-|
-|**Total y productividad media**|**764**|-|-|**2318**|-|-|
+|Requerimiento|Frontend (JS+HTML LOC)|Tiempo real Frontend|Backend (Java LOC)| Tiempo real Backend|
+|---|---|---|---|---|
+|R11|157|3.86|164|21.83|
+|R12|248|9.85|870|9.27|
+|R13|218|4.53|85|3.00|
+|R15|99|3.23|23|4.00|
+|R17|42|2.13|112|6.00|
+|**Total y productividad media**|**764**|**23.61**|**2318**|**44.10**|
+
+La productividad para ciclo 4 fué:
+- **Frontend (HTML+CSS+JS): 32.36 LOC/Hora:** Estuvo por encima de la productividad calculada, puede ser que en el cálculo anterior no se incluían LOC de lenguajes de visualización como HTML y/o CSS, que son vitales en el desarrollo con AngularJS.
+- **Backend (Java): 28.44 LOC/Hora:** Productividad muy similar a la esperada.
