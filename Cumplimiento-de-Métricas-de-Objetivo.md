@@ -6,4 +6,4 @@
 |--------|-------------------|----------------------|
 |Bajar Deuda Técnica en un 90 % y Aumentar Cubrimiento de pruebas automáticas a mínimo 70% | En el Front la deuda técnica bajo a 1 hora y en el Back a 4 horas y 4 minutos | En el Front: se redujo la deuda técnica pero no se cumplió la meta de reducción del 90%, en el cubrimiento se cumplió el objetivo con 83.5%. En el Back: se logró el objetivo de disminución de deuda con un 91% , en el cubrimiento se cumplió el objetivo con un 77.7% | 
 |Lograr una adecuada incorporación de las nuevas personas que ingresan al equipo. | Lo integrantes nuevos desarrollaron el 97.2% del código asociado a deuda técnica y cubrimiento | El grupo cumplió con el objetivo y sobrepaso las expectativas | 
-|Lograr una adecuada incorporación de las nuevas personas que ingresan al equipo. | 222222 | 2222222222 |
+|Mejoramiento de la percepción interna del grupo. | [] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Resultado-encuesta-satisfacci%C3%B3n-de-grupo)  | 2222222222 |
