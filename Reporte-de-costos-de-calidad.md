@@ -39,7 +39,7 @@ Las reuniones iniciales de cada requerimiento evitaron desviaciones del proceso,
 
 ### Pruebas unitarias y automáticas
 En esta estrategia se invirtió 46 horas de esfuerzo, permitiendo aumentar el cubrimiento de las pruebas a los niveles requeridos (sobre 70%), permitiendo hacer test de regresión ante cualquier cambio, para evidenciar si cada commit afectaba otros requerimientos preexistentes.
-En caso de no existir, el costo de depurar un código que probablemente no fue hecho por el mismo desarrollador (o que ha olvidado como funciona) se traduce en un esfuerzo mayor (se estima al menos 50 horas en el ciclo 4, pero serían mas en ciclos futuros).
+En caso de no existir, el costo de depurar un código que probablemente no fue hecho por el mismo desarrollador (o que ha olvidado como funciona) se traduce en un esfuerzo mayor (se estima al menos 60 horas en el ciclo 4, pero serían mas en ciclos futuros o cuando rote el personal).
 
 ### Verificación de la funcionalidad integrada (Pruebas de usuario)
 En el anterior ciclo se evidenció que aunque los desarrolladores finalizaban sus asignaciones no se preocupaban por cómo estas interactuaban con otras, existiendo algunas veces funcionalidades que no tenían acceso si no se insertaban datos específicos en la base de datos (condiciones provenientes de otros módulos). Dado esto y para medir los costos de calidad y no conformidad se decidió que toda funcionalidad sería probada por otro(s) miembros del equipo que no la hubieran desarrollado. Para tal fin se destinó un 20% del tiempo estimado de desarrollo, finalmente fueron 9 horas de esfuerzo.
@@ -61,7 +61,10 @@ Los costos de conformidad igualmente se medirán como un esfuerzo (que se podrí
 |Estrategia| Costo calidad invertido (horas)| Costo de no conformidad prevenido (horas)|
 |--------|------------|-----------|
 |Capacitación| 6 | 12 |
-|Capacitación| 6 | 12 |
+|Reniones de análisis y diseño| 13 | 24 |
+|Pruebas automáticas| 46 | 60 |
+|Verificación de la funcionalidad integrada| 9 | 12 |
 
+## Estrategias adicionales
 
-
+Para prevenir los errores que aún son detectados, se debería llegar a aplicar revisiones por pares e inspecciones de código.
