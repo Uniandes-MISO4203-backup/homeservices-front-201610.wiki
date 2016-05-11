@@ -27,3 +27,6 @@
 - [Generales del equipo](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora#generales-del-equipo)
 - [De los individuos y sus roles](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora#de-los-individuos-y-sus-roles)
 - [Del curso](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora#del-curso)
+
+# Presentación 
+- [Presentación](https://docs.google.com/presentation/d/15Hb08yEhkfv8KNaAQAU2eWl6T9xYVtHyx5Ur5w3waok/edit?usp=sharing)
