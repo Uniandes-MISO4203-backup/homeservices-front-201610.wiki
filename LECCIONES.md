@@ -1,1 +1,0 @@
-Lecciones aprendidas durante el curso
