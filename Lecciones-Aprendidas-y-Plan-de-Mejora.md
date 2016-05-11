@@ -11,7 +11,7 @@ La planeación y estimación inicial del ciclo fue clave para fomentar la proact
 
 Gracias a la distribución de roles y la asignación de tareas granulares se logró cumplir con los compromisos semanales
 
-Un plan de mejora a nivel de grupo seria distribuir más equitativamente las cargas de trabajo ya que actualmente algunos miembros del grupo se sobre cargan con tareas debido a que son los únicos que dominan con claridad cierto tema
+Un plan de mejora a nivel de grupo seria distribuir más equitativamente las cargas de trabajo ya que actualmente algunos miembros del grupo se sobre cargan con tareas debido a que son los únicos que dominan con claridad cierto tema (por ejemplo la integración a la rama master de Backend era realizado por un ingeniero de Frontend)
 ***
 
 ### De los individuos y sus roles
