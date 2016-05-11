@@ -17,10 +17,10 @@
 - [Análisis de productividad de desarrollo](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo-4-valor-ganado)
 
 # Reflexión estrella de mar 
-- [JHON Integración de nuevos miembros](https://github.com/MISO4203-201610/HomeServices-Front/wiki/reflexion-integracion-nuevos-miembros)
-- [JHON Control de cambios](https://github.com/MISO4203-201610/HomeServices-Front/wiki/ciclo4-control-de-cambios)
-- [JHON Trazabilidad de los requerimientos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/trazabilidad-de-los-requerimientos)
-- [JHON Programación de las pruebas](https://github.com/MISO4203-201610/HomeServices-Front/wiki/programación-de-las-pruebas)
+- [Integración de nuevos miembros](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reflexi%C3%B3n-estrella-de-mar-aspectos-relevantes#la-integraci%C3%B3n-de-los-nuevos-miembros)
+- [Control de cambios](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reflexi%C3%B3n-estrella-de-mar-aspectos-relevantes#el-control-de-cambios)
+- [Trazabilidad de los requerimientos](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reflexi%C3%B3n-estrella-de-mar-aspectos-relevantes#la-trazabilidad-de-los-requerimientos)
+- [Programación de las pruebas](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Reflexi%C3%B3n-estrella-de-mar-aspectos-relevantes#la-programaci%C3%B3n-de-las-pruebas)
 
 # Lecciones aprendidas
 - [Estrategias de distribución de tareas](https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora#estrategia-de-distribuci%C3%B3n-de-tareas)
