@@ -14,6 +14,8 @@ Con el objetivo de hacer seguimiento, análisis y obtener conclusiones sobre el 
 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado.PNG)
 
+![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/TiempoxActividad.PNG)
+
 # Productividad del equipo 
 
 La productividad del equipo en términos de LOC cambia dependiendo del lenguaje en que se trabaja.
