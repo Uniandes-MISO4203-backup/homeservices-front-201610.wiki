@@ -7,7 +7,7 @@ Se puede mejorar en la documentación y control de tareas aisladas que en muchas
 
 ### Generales del equipo
 
-La planeación y estimación inicial del ciclo fue clave para fomentar la proactividad y organización del grupo.
+La planeación y estimación inicial del ciclo fue clave para fomentar la proactividad, introducir los nuevos desarrolladores y organización del grupo.
 
 Gracias a la distribución de roles y la asignación de tareas granulares se logró cumplir con los compromisos semanales
 
