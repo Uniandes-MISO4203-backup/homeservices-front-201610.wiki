@@ -39,5 +39,5 @@
 * [Presentación Ciclo 4] (https://docs.google.com/presentation/d/15Hb08yEhkfv8KNaAQAU2eWl6T9xYVtHyx5Ur5w3waok/edit#slide=id.p3)
 
 ## Entrega final
-* [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas)
+* [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas-y-Plan-de-Mejora)
 * [Métricas de producto] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/M%C3%A9tricas-de-producto)
