@@ -3,6 +3,7 @@
 El equipo se organizó por áreas de experticia(Front y back), con esta decisión se logró un acoplamiento eficiente de los nuevos miembros del grupo y un cumplimiento de los requerimientos propuestos y acordados con el cliente.
 
 Se puede mejorar en la documentación y control de tareas aisladas que en muchas ocasiones se asignan y se completan pero no se registran. Esta situación distorsiona los reportes de progreso del ciclo los cuales no evidencian todo el esfuerzo realizado por el grupo
+***
 
 ### Generales del equipo
 
@@ -11,12 +12,14 @@ La planeación y estimación inicial del ciclo fue clave para fomentar la proact
 Gracias a la distribución de roles y la asignación de tareas granulares se logró cumplir con los compromisos semanales
 
 Un plan de mejora a nivel de grupo seria distribuir más equitativamente las cargas de trabajo ya que actualmente algunos miembros del grupo se sobre cargan con tareas debido a que son los únicos que dominan con claridad cierto tema
+***
 
 ### De los individuos y sus roles
 
 El rol de líder estuvo bien asignado y todos los miembros del grupo aportaron para hacer más eficiente su labor.
 
 El plan de mejora está enfocado a la asignación y definición explícita de otros roles fundamentales en el desempeño del grupo. El líder técnico, el líder de calidad y el arquitecto son importantes para los siguientes ciclos que se desarrollarán para este proyecto.
+***
 
 ### Del curso
 
