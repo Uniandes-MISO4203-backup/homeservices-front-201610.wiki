@@ -10,3 +10,5 @@ Con el objetivo de lograr seguimientos, análisis y conclusiones sobre el desarr
 
 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado_Ganado_Real.PNG)
+
+![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado.PNG)
