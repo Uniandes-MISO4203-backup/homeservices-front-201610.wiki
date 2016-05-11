@@ -1,5 +1,8 @@
 # Análisis de Valor Ganado
 
+|Objetivo| Descripción| Estrategia| Medición|
+|--------|------------|-----------|---------|
+
 
 
 
