@@ -1,0 +1,2 @@
+- Teniendo en cuenta los comentarios recibidos, en general es evidente que se cumplio con los compromisos con respecto al grupo y al resultado esperado.
+- Existe una oportunidad de mejora frente a la disponibilidad semanal, aunque aun así el trabajo y producto final no se ve afectado, dado que la entrega si se cumple.
