@@ -1,2 +1,3 @@
 - Teniendo en cuenta los comentarios recibidos, en general es evidente que se cumplio con los compromisos con respecto al grupo y al resultado esperado.
 - Existe una oportunidad de mejora frente a la disponibilidad semanal, aunque aun así el trabajo y producto final no se ve afectado, dado que la entrega si se cumple.
+- Siempre se mantuvo buena disposición hacia al grupo con respecto a nuevas ideas y el trabajo en general, pero se puede mejorar con respecto a la actitud que el grupo percibe por mi parte, es decir tener un mejor actitud a la hora de las reuniones. 
