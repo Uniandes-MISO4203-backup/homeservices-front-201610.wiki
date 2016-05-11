@@ -1,12 +1,12 @@
 # Análisis de Valor Ganado
 
-Con el objetivo de hacer seguimiento, análisis y obtener conclusiones sobre el desarrollo del ciclo 4, se han reportado en el TeamWork las actividades de cada uno de los integrantes. Con disciplina y puntualidad en el diligenciamiento de las fechas de inicio, fin y cierre de las actividades, con registro exacto del tiempo utilizado para el desarrollo de cada actividad y con el manejo de tags para cada una de las tareas. Lo anterior nos ha permitido obtener los datos de valor estimado, valor ganado y valor real con las siguientes conclusiones: 
+Con el objetivo de hacer seguimiento, análisis y obtener conclusiones sobre el desarrollo del ciclo 4, se han reportado en el TeamWork las actividades de cada uno de los integrantes; Con disciplina y puntualidad en el diligenciamiento de las fechas de inicio, fin y cierre de las actividades, con registro exacto del tiempo utilizado para el desarrollo de cada actividad y con el manejo de tags para cada una de las tareas. Lo anterior nos ha permitido obtener los datos de valor estimado, valor ganado y valor real con las siguientes conclusiones: 
 
 |Observación| Descripción|
 |--------|------------|
 |Fase Inicial de Ciclo  (Primera Semana): |Se observa que durante los primeros cuatro días de la primera semana  no se cumplió con las actividades planeadas. Este atraso fue superado durante los tres días siguientes siendo necesario ampliar las horas de dedicación diaria. |
 |Fase Intermedia del Ciclo (Diez días siguientes a la Primera Semana):  |Durante estos días se cumple en buena medida con la dedicación de tiempo que se había estimado, sin embargo no se logró culminar con las actividades. Esto representa un atraso importante faltando solo 4 días para terminar el ciclo. Dos causas para esta desviación es que la estimación no tuvo en cuenta la complejidad de algunos componentes y tampoco tuvo en cuenta la curva de aprendizaje de los nuevos integrantes. |
-|Fase Final del Ciclo (Últimos 4 días de la Tercera Semana):  | Como medida contingente y ante el propósito de cumplir con el plan de trabajo, el grupo dedica más tiempo del planeado desde el día sábado 7 de mayo hasta el día martes 10 de mayo logrando finalizar las tareas pendientes. Lo anterior representó un esfuerzo adicional el cual pudo evitarse cumplimendo con dedicación que se habia planeado para la primera semana.   |
+|Fase Final del Ciclo (Últimos 4 días de la Tercera Semana):  | Como medida contingente y ante el propósito de cumplir con el plan de trabajo, el grupo dedica más tiempo del planeado desde el día sábado 7 de mayo hasta el día martes 10 de mayo logrando finalizar las tareas pendientes. Lo anterior representó un esfuerzo adicional el cual pudo evitarse al cumplir con la dedicación que se habia planeado para la primera semana.   |
 | Tiempo Real | Se cumplió completamente con las tareas planeadas para el ciclo y para lograrlo fue necesario invertir un 25 % mas del tiempo estimado. |
 
 
