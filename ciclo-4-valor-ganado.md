@@ -6,5 +6,7 @@ Con el objetivo de lograr seguimientos, análisis y conclusiones sobre el desarr
 |--------|------------|
 |Fase Inicial de Ciclo  (Primera Semana): |Se observa que durante los primeros cuatro días de la primera semana  no se cumplió con las actividades planeadas. Este atraso fue superado durante los tres días siguientes siendo necesario ampliar las horas de dedicación diaria. |
 |Fase Intermedia del Ciclo (Diez días siguientes a la Primera Semana):  |Durante estos días se cumple en buena medida con la dedicación de tiempo que se había estimado, sin embargo no se logró culminar con las actividades. Esto representa un atraso importante faltando solo 4 días para terminar el ciclo. Dos causas para esta desviación es que la estimación no tuvo en cuenta la complejidad de algunos componentes y tampoco tuvo en cuenta la curva de aprendizaje de los nuevos integrantes. |
+|  |  |
+
 
 ![](https://raw.githubusercontent.com/MISO4203-201610/HomeServices-Front/master/documents/Planeado_Ganado_Real.PNG)
