@@ -1,8 +1,8 @@
 ### Estrategia de distribución de tareas
 
-El equipo se organizó por áreas de experticia(Front y back), con esta decisión se logró un acoplamiento eficiente de los nuevos miembros del grupo y un cumplimiento de los requerimientos propuestos y acordados con el cliente.
+El equipo se organizó por áreas de experticia(Front y back), con esta decisión se logró un acoplamiento eficiente de los nuevos miembros del grupo y un cumplimiento de los requerimientos propuestos y acordados con el cliente. Al inicio de cada desarrollo se hace una reunión de diseño detallado, donde se establece el contrato de los servicios y cómo se verá la funcionalidad.
 
-Se puede mejorar en la documentación y control de tareas aisladas que en muchas ocasiones se asignan y se completan pero no se registran. Esta situación distorsiona los reportes de progreso del ciclo los cuales no evidencian todo el esfuerzo realizado por el grupo
+Se puede mejorar en la documentación y control de tareas aisladas que en muchas ocasiones se asignan y se completan pero no se registran. Esta situación distorsiona los reportes de progreso del ciclo los cuales no evidencian todo el esfuerzo realizado por el grupo. Podría proponerse que el cargo de director de planeación sea el encargado de registrar todas las tareas y estimados en teamwork, además de hacer seguimiento diario del progreso (valor ganado).
 ***
 
 ### Generales del equipo
