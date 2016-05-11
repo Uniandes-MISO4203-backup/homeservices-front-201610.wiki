@@ -1,6 +1,6 @@
 # Análisis de Valor Ganado
 
-Con el objetivo de lograr seguimientos, análisis y conclusiones sobre el desarrollo del ciclo 4, se han registrado en detalle las actividades en el TeamWork. Con disciplina y puntualidad en el diligenciamiento de las fechas de inicio, fin y cierre de las actividades más una asignación del tiempo estimado y tags, nos ha permitido obtener los datos de valor estimado, valor ganado y valor real con las siguientes conclusiones: 
+Con el objetivo de lograr seguimientos, análisis y conclusiones para la retroalimentación sobre el desarrollo del ciclo 4, se han registrado en detalle las actividades en el TeamWork. Con disciplina y puntualidad en el diligenciamiento de las fechas de inicio, fin y cierre de las actividades más una asignación del tiempo estimado y tags, nos ha permitido obtener los datos de valor estimado, valor ganado y valor real con las siguientes conclusiones: 
 
 |Observación| Descripción|
 |--------|------------|
