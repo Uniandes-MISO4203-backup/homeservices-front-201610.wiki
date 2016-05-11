@@ -35,10 +35,9 @@
 * [Estrategia] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Ciclo-4-Lanzamiento-y-estrategia)
 * [Estimación] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Estimación-ciclo-4)
 * [Integración de nuevos compañeros] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Integraci%C3%B3n-de-nuevos-compa%C3%B1eros-al-grupo)
+* [Costos de calidad] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/COSTOS-DE-CALIDAD)
 
 
 ## Entrega final
-
-* [Costos de calidad] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/COSTOS-DE-CALIDAD)
 * [Lecciones Aprendidas] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/Lecciones-Aprendidas)
 * [Métricas de producto] (https://github.com/MISO4203-201610/HomeServices-Front/wiki/M%C3%A9tricas-de-producto)
