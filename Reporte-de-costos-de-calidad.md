@@ -58,9 +58,10 @@ Los costos de conformidad igualmente se medirán como un esfuerzo (que se podrí
 
 ## Comparativo
 
-|Estrategia|Costo calidad invertido (horas) | Costo de no conformidad prevenido (horas)|
-|--|--|--|
-|Capacitación|6|12|
+|Estrategia| Costo calidad invertido (horas)| Costo de no conformidad prevenido (horas)|
+|--------|------------|-----------|
+|Capacitación| 6 | 12 |
+|Capacitación| 6 | 12 |
 
 
 
