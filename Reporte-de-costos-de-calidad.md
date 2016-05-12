@@ -64,7 +64,10 @@ Los costos de conformidad igualmente se medirán como un esfuerzo (que se podrí
 |Reniones de análisis y diseño| 13 | 24 |
 |Pruebas automáticas| 46 | 60 |
 |Verificación de la funcionalidad integrada| 9 | 12 |
+|Total| 74 | 108 |
+![Costos de calidad y de no conformidad](https://docs.google.com/spreadsheets/d/15iCVFsbHondfiwZkQRZxwedPCKYVgyMdAXsq8ILGL4E/pubchart?oid=1494536022&format=image)
 
 ## Estrategias adicionales
+Queda claro que es mejor invertir preventivamente en calidad y no esperar el costo de la no conformidad.
 
 Para prevenir los errores que aún son detectados, se debería llegar a aplicar revisiones por pares e inspecciones de código.
