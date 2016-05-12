@@ -38,3 +38,14 @@ Para medir la misma productividad, partimos desde las métricas del producto par
 La productividad para ciclo 4 fué:
 - **Frontend (HTML+CSS+JS): 32.36 LOC/Hora:** Estuvo por encima de la productividad calculada, puede ser que en el cálculo anterior no se incluían LOC de lenguajes de visualización como HTML y/o CSS, que son vitales en el desarrollo con AngularJS.
 - **Backend (Java): 28.44 LOC/Hora:** Productividad muy similar a la esperada.
+
+# Tiempo estimado y real
+## Frontend
+En frontend la estimación estuvo cercana al tiempo ejecutado, 90,81%, lo que indica que se desarrolló un 10% mas rápido de lo esperado.
+
+![Frontend tiempo real y estimado](https://docs.google.com/spreadsheets/d/15iCVFsbHondfiwZkQRZxwedPCKYVgyMdAXsq8ILGL4E/pubchart?oid=463491242&format=image)
+
+## Backend
+En backend la estimación de tiempo se desvió más, el desarrollo tomó un 60,41% del estimado inicial. Este resultado era esperado dado que el intervalo de confianza para tareas pequeñas en PROBE era muy amplio.
+
+![Backend tiempo real y estimado](https://docs.google.com/spreadsheets/d/15iCVFsbHondfiwZkQRZxwedPCKYVgyMdAXsq8ILGL4E/pubchart?oid=376056881&format=image)
